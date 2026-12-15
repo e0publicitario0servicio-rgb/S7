@@ -91,3 +91,14 @@ Activa únicamente los módulos que utilice tu campaña.
 Consulta rápida de conceptos y reglas.
 
 - [[Glosario/index|Glosario]]
+
+---
+
+## Formatos
+
+Cómo presentar y leer los poderes y el equipamiento de S7.
+
+- [[Formatos/index|Índice de formatos]]
+- [[Formatos/poderes|Poderes]]
+- [[Formatos/armas|Armas]]
+- [[Formatos/armaduras|Armaduras]]
