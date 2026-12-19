@@ -24,6 +24,8 @@
 
 ## Resolución
 
+- **Dificultad(#):** Indica el valor que la tirada debe alcanzar o superar para conseguir el efecto. Puede expresarse como **Dificultad(12)** o especificar la habilidad utilizada, como **Dificultad(Atletismo 12)**. ^dificultad
+
 - **Determinada(#):** No requiere realizar una tirada para resolver su efecto. Si posee un valor entre paréntesis, se considera dicho valor. ^determinada
 
 - **Precisión(#):** Reduce penalizadores aplicados por condiciones perceptivas, como oscuridad, niebla, invisibilidad, camuflaje u otros efectos similares. ^precision
