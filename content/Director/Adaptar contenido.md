@@ -10,7 +10,7 @@ El personaje realiza la tirada de la habilidad correspondiente según [[3.1 Tira
 
 Un adversario de otro sistema tiene una bonificación de ataque de **+5**. Para este ejemplo, el Director decide conservar ese número como **total de su habilidad ofensiva** en S7.
 
-Si obtiene 12 en el d20, su resultado es 17. Frente a una defensa de 16, el ataque vence; frente a una defensa de 17, gana el defensor. El impacto se resuelve según [[3.6 Combate]]. El +5 ya representa el total de la habilidad, por lo que no se vuelve a sumar un modificador de atributo.
+Si obtiene 12 en el d20, su resultado es 17. Frente a una defensa de 16, el ataque vence; frente a una defensa de 17, gana el defensor. El impacto se resuelve según [[3.6 Combate]]. Las habilidades Principales ofensivas no aplican modificadores de atributo.
 
 Conservar ese valor es una elección para esta adaptación: la bonificación original no garantiza por sí sola una amenaza equivalente en S7.
 

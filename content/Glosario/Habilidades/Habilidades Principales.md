@@ -2,6 +2,8 @@
 
 Las habilidades principales ofensivas representan las distintas formas en las que un personaje puede realizar ataques.
 
+Su total suma los puntos invertidos y las bonificaciones o penalizadores correspondientes. **Los modificadores de atributo no se aplican a las habilidades Principales ofensivas**, tanto si son positivos como negativos.
+
 La única habilidad reservada para todos los personajes es **Sin armas**, que representa el combate utilizando el propio cuerpo.
 
 El resto de espacios se encuentran libres para las distintas formas de combate que el personaje pueda aprender, como armas, artes marciales, hechizos u otras capacidades ofensivas otorgadas por módulos.
