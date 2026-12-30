@@ -1,0 +1,45 @@
+La **filosofía** expresa lo que tu personaje considera valioso, lo que teme perder o aquello por lo que está dispuesto a pagar un precio. Elige una y piensa en qué decisión tomaría cuando sus convicciones le costaran algo.
+
+- **Adicto al riesgo.** Necesitas sentir que puedes morir para saber que estás vivo. Cuando el camino seguro y el peligroso llevan al mismo lugar, eliges el que te hace oír el corazón en los oídos.
+- **Arriesgado.** Estás dispuesto a apostar la vida por una recompensa que lo merezca. Puedes esperar años hasta que aparezca la oportunidad y jugártelo todo en una sola noche.
+- **Artista.** Quieres dejar algo que sobreviva a tu muerte. Puede ser una obra, una institución o una idea que otros sigan transmitiendo cuando hayan olvidado tu nombre.
+- **Autócrata.** Crees que las decisiones deben recaer en una sola persona y esa persona eres tú. Exiges obediencia y asumes la responsabilidad de lo que ocurra, incluso si tu orden lleva al grupo al desastre.
+- **Bravucón.** Para ti, el poder da la razón. En cuanto descubres la debilidad de alguien, la aprovechas para quitarle lo que quieres. Solo respetas a quien puede hacerte pagar el precio.
+- **Competidor.** Necesitas medir tu valía frente a la de otros. Una victoria fácil te deja insatisfecho. Buscas a quien pueda derrotarte y decides hasta dónde estás dispuesto a llegar para vencerlo.
+- **Comunismo.** Crees que quienes producen la riqueza deben poseer en común los medios para producirla. Quieres acabar con la explotación de quienes trabajan para enriquecer a otros, incluso si tienes que renunciar a tus propios privilegios.
+- **Conformista.** Encuentras tu lugar al servir a un grupo bajo la dirección de alguien en quien confías. Si dos líderes te exigen obediencia, sigues a quien crees capaz de mantener unido al grupo.
+- **Desconfiado.** Das por hecho que cualquiera puede traicionarte. Antes de entregar un secreto, compruebas quién te lo pide, qué gana con él y a quién podría vendérselo.
+- **Destinado.** Crees que cada suceso ocupa un lugar en un plan que apenas alcanzas a comprender. Cuando una puerta se cierra, aceptas que quizá debías tomar otro camino.
+- **Director.** Ves el mundo como un engranaje que ha perdido su orden. Buscas la pieza que falla, reorganizas el conjunto y devuelves a cada cual su función, aunque tengas que desmantelar lo que otros construyeron.
+- **Egoísmo.** Tu bienestar es la medida de cada decisión. Ayudas a otros cuando su gratitud, su lealtad o su deuda te resultan útiles. Si te conviene, te atribuyes el mérito de su trabajo.
+- **Entrenador.** Crees que el cuerpo se forja con esfuerzo diario. Mides la fortaleza de los demás por lo que soportan durante el entrenamiento y desprecias las capacidades que no se ganan con sudor.
+- **Estrella.** Necesitas que el mundo conozca tu nombre. Una hazaña sin testigos te sabe a derrota. Si vas a morir, quieres que alguien esté allí para contarlo.
+- **Eudemonismo.** Buscas una vida plena cultivando tus virtudes y ejerciéndolas en tus decisiones. La generosidad, el valor o la justicia adquieren sentido cuando te cuesta algo practicarlos.
+- **Existencialismo.** Tu vida adquiere el sentido que le das con tus decisiones. Puedes abandonar una vida segura para seguir una vocación y asumir las consecuencias sin culpar al destino ni a quienes te educaron.
+- **Extraño.** Rechazas que otros decidan qué clase de persona debes ser. Aunque nadie te castigue por apartarte de la norma, te niegas a vivir según las expectativas ajenas.
+- **Frustrado.** Sabes de lo que eres capaz y detestas lo que los demás esperan de ti por ello. Ocultas tu talento porque cada vez que lo muestras alguien encuentra una nueva carga que echarte encima.
+- **Humanismo.** Reconoces la dignidad de toda persona, incluso la de quien te ha hecho daño. Puedes exigir que un enemigo responda por sus crímenes y enfrentarte a quienes quieren humillarlo o torturarlo.
+- **Juez.** Confías en procedimientos que cualquiera pueda aplicar y revisar. Cuando una decisión depende del capricho de quien manda, buscas una regla que permita resolver también el próximo caso.
+- **Justo.** Te entrometes en disputas para averiguar quién sufrió el daño y qué reparación merece. Si tu mejor amigo es el culpable, esperas que pague por lo que hizo.
+- **Kantismo.** Antes de actuar, te preguntas si aceptarías que cualquiera siguiera el mismo principio en tu lugar. Cumples tu deber incluso cuando te perjudica y te niegas a tratar a una persona como simple instrumento de tus fines.
+- **Maldito.** Quieres que el mundo conozca el monstruo en el que te convirtió. Haces sufrir a otros lo que tú sufriste y, cuando se quedan sin voz para suplicar, buscas una atrocidad que todavía no hayan imaginado.
+- **Malvado.** Eliges la crueldad incluso cuando podrías conseguir lo mismo sin lastimar a nadie. Puedes salvar a una ciudad y disfrutar humillando al prisionero que te reveló cómo hacerlo.
+- **Maquiavélico.** Manipulas a las personas para que tomen por voluntad propia las decisiones que te convienen. Una verdad dicha a medias puede conseguirte lo que una amenaza arruinaría.
+- **Mártir.** Estás dispuesto a sufrir por una causa, a salvar a otros o a convertir tu castigo en un mensaje. Puedes aceptar la tortura para proteger un nombre o exhibir tus heridas para que otros se unan a ti.
+- **Niño.** Buscas en los demás la seguridad de quien espera que alguien lo cuide. Confías en que las personas que quieres sabrán qué hacer y te duele descubrir que también pueden abandonarte.
+- **Patriotismo.** Tu tierra, su gente y su historia forman parte de lo que eres. Defiendes a tus compatriotas cuando los persiguen y estás dispuesto a sacrificar tus intereses por el futuro de tu patria.
+- **Pedagogo.** El conocimiento solo perdura si alguien más aprende a usarlo. Enseñas lo que sabes hasta que tu aprendiz puede hacerlo por sí mismo y transmitirlo a otros.
+- **Penitente.** Vives con la culpa de los crímenes que cometiste. Buscas reparar el daño y afrontar a quienes lo sufrieron, aun a sabiendas de que pueden negarte el perdón.
+- **Perfeccionista.** Exiges a los demás lo mismo que a ti. Eres capaz de rehacer una obra terminada por un defecto que solo tú ves, aunque te cueste el pago o la paciencia de quienes trabajan contigo.
+- **Protector.** Quieres ser la persona a la que otros recurren cuando tienen miedo. Te interpones entre ellos y el peligro, ya sea por cariño o por la satisfacción de saber que te necesitan.
+- **Racismo.** Crees que tu raza merece gobernar a las demás. Justificas que se les arrebaten tierras, derechos y libertad por su origen. Ante los méritos de alguien a quien desprecias, buscas una excusa para negárselos.
+- **Rebelde.** Desafías a quien pretende que obedezcas por el mero hecho de tener autoridad. Burlas sus prohibiciones y expones sus abusos para que otros se atrevan a desobedecer.
+- **Sádico.** El dolor ajeno te produce placer. Puedes apreciar a alguien y aun así disfrutar cada grito mientras le cosen una herida. Te fascina descubrir cuánto sufrimiento puede soportar antes de quebrarse.
+- **Sexismo.** Crees que el sexo de una persona determina a quién debe obedecer y qué lugar merece ocupar. Usas esa creencia para justificar la humillación, la exclusión y el abuso de poder.
+- **Solitario.** Valoras la libertad de vivir sin vínculos que te obliguen a quedarte. Puedes luchar junto a otros y marcharte antes de que la victoria se convierta en una promesa de volver.
+- **Superior.** Quieres demostrar que puedes llegar a la cima por tus propios medios. Rechazas favores que te dejen en deuda y prefieres cargar con un fracaso antes que deberle a alguien tu victoria.
+- **Superviviente.** Mientras sigas respirando, buscas una salida. Cuando el plan fracasa y los demás se resignan, peleas por conservar la vida aunque tengas que abandonar todo lo que querías salvar.
+- **Tradicionalista.** Confías en las costumbres que resistieron el paso de las generaciones. Conservas los ritos y las formas de vida que heredaste y solo aceptas cambiarlos cuando mantenerlos resulta imposible.
+- **Utilitarismo.** Comparas las consecuencias de cada opción para todos los afectados. Si solo puedes salvar a un grupo, eliges el que te permita evitar más sufrimiento, aunque entre los condenados haya alguien a quien amas.
+- **Vano.** Crees que todo esfuerzo acaba en la nada. Puedes obedecer, rebelarte o seguir trabajando por costumbre, convencido de que al final se perderá hasta el recuerdo de lo que hiciste.
+- **Visionario.** Imaginas un futuro que los demás consideran imposible. Aceptas que quizá nunca llegues a verlo y aun así intentas convencer a otros de que empiecen a construirlo contigo.

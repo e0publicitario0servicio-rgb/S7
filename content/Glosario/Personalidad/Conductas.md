@@ -1,0 +1,38 @@
+La **conducta** describe cómo suele actuar tu personaje ante los demás, bajo presión o cuando nadie lo observa. Elige una y piensa en cómo se manifestaría en una escena de la partida.
+
+- **Agresiva.** Conviertes la menor ofensa en una pelea. Si alguien insulta a un amigo, puedes ser tú quien le rompa los dientes antes de que tu amigo abra la boca.
+- **Amistosa.** Un gesto amable te basta para tratar a un desconocido como a un viejo amigo. Le haces confidencias, lo abrazas y te tomas libertades que quizá él aún no te ha concedido.
+- **Audaz.** Cuando surge una oportunidad, actúas antes de que se cierre. Confías en tu habilidad para salir del apuro y te atreves a dar el primer paso mientras los demás calculan el riesgo.
+- **Cobarde.** Cuando el peligro se vuelve real, buscas una excusa para retirarte. Puedes haber jurado que cuidarías la espalda de alguien y salir corriendo en cuanto oigas el primer disparo.
+- **Compasiva.** Reconoces el sufrimiento ajeno y procuras aliviarlo. Puedes detenerte a vendar las heridas de alguien que, hace un momento, intentaba matarte.
+- **Confiable.** Cumples tu palabra incluso cuando hacerlo te perjudica. Si prometiste guardar un secreto, lo mantienes cuando revelarlo podría salvarte el pellejo.
+- **Controladora.** Necesitas decidir qué hace cada persona y cómo lo hace. Revisas sus pasos, corriges sus decisiones y, si alguien se aparta de tu plan, le quitas los medios para seguir adelante por su cuenta.
+- **Cortés.** Cuidas las formas incluso cuando vas a cometer una atrocidad. «Perdóneme, señora. Esto no es personal», dices antes de cortarle la garganta y cubrir la herida con un pañuelo de seda.
+- **Delirante.** Encuentras sentido en lo que otros apenas perciben. Hablas con sombras, ríes en los entierros y pides consejo a los cadáveres. «El sol me habló anoche. Dijo que debo arrancarte los ojos antes del alba».
+- **Disciplinada.** Sigues una rutina incluso cuando nadie te vigila. Si las circunstancias te obligan a improvisar, estableces un método y lo cumples hasta terminar el trabajo.
+- **Distraída.** Un detalle insignificante puede apartarte de lo que estabas haciendo. Mientras te explican cómo desactivar una trampa, te preguntas quién grabó esas iniciales en la tapa.
+- **Elocuente.** Sabes qué palabras, pausas y gestos pueden conmover a quien te escucha. Cuando una discusión se estanca, encuentras la manera de que cada bando entienda lo que el otro teme perder.
+- **Extrovertida.** Buscas compañía y disfrutas reuniendo a la gente. Piensas en voz alta, invitas a otros a tus planes y prefieres discutir una idea en grupo antes de darle forma a solas.
+- **Hiperactiva.** Te cuesta permanecer quieto. Mientras esperas una respuesta, revisas el equipo, recorres la habitación y empiezas otra tarea antes de acabar la primera.
+- **Holgazana.** Buscas la manera de ahorrarte cualquier esfuerzo. Si te toca montar guardia, encuentras un sitio cómodo desde el que puedas oír a los demás cuando den la alarma.
+- **Humilde.** Reconoces lo que sabes hacer y admites lo que te supera. Cuando te felicitan por una victoria, señalas quién te salvó la vida y qué error tuviste que corregir.
+- **Idiota.** Haces de cada ocasión un espectáculo para tu propio entretenimiento. Dices lo que se te antoja, aunque arruines el trabajo de los demás, y te burlas de quien intenta explicarte por qué la has cagado.
+- **Implacable.** Una vez que eliges un objetivo, sigues adelante aunque el precio sea tu vida o la de quienes te rodean. «Se arrastró con las tripas colgando solo para clavar la daga en el pecho del blanco. Luego murió en paz».
+- **Impredecible.** Cambias de método sobre la marcha y sorprendes incluso a tus aliados. Puedes pasar horas preparando una emboscada y luego salir al camino a negociar con tu presa.
+- **Indecisa.** Cada opción te hace dudar de la anterior. Pides otra opinión, cambias de parecer y, cuando por fin eliges, quizá alguien ya haya decidido por ti.
+- **Infantil.** Quieres lo que quieres ahora. Cuando alguien te lo niega, haces una rabieta, buscas a quien te dé la razón o abandonas la tarea para que los demás paguen tu disgusto.
+- **Insegura.** Dudas de tu capacidad incluso después de haber demostrado lo que vales. Buscas la aprobación de quienes te importan y escondes tus errores por miedo a defraudarlos.
+- **Insensata.** Actúas sin pensar en las consecuencias para ti o para los demás. Puedes prender fuego a una puerta para abrirla sin preguntarte quién está atrapado al otro lado.
+- **Introvertida.** Prefieres la soledad o la compañía de unos pocos. En una reunión escuchas más de lo que hablas y necesitas tiempo a solas para ordenar lo que piensas y sientes.
+- **Lasciva.** Buscas despertar y satisfacer el deseo sexual. Una mirada sostenida, una insinuación o una conversación a media voz pueden bastarte para convertir un encuentro en un juego de seducción.
+- **Misteriosa.** Eliges qué revelar y qué dejar a la imaginación. Respondes con otra pregunta, callas justo antes de dar un nombre y dejas que los demás se pregunten cuánto sabes.
+- **Narcisista.** Exiges que los demás reconozcan tu importancia. Si otro recibe los aplausos que crees merecer, minimizas su logro o conviertes su triunfo en una historia sobre ti.
+- **Optimista.** Ante un fracaso, buscas lo que todavía puede salir bien. Si el puente se derrumba, señalas los pilares que siguen en pie y empiezas a pensar en cómo cruzar.
+- **Pasional.** Te entregas por entero a lo que amas. Puedes pasar noches sin dormir persiguiendo una idea y arrastrar a otros con tu entusiasmo hasta que el resto del mundo desaparezca de tu cabeza.
+- **Pesimista.** Anticipas el peor desenlace y encuentras motivos para dudar incluso de las buenas noticias. Si llegan refuerzos, te preguntas cuánto tardarán en abandonarte.
+- **Podrida.** Has perdido toda esperanza de redención. Sigues caminando como un cadáver que respira, porque hasta la muerte te parece vacía. «No busco justicia ni oro. Solo matar el tiempo antes de que él me mate a mí».
+- **Reflexiva.** Antes de actuar, buscas entender qué está pasando. Repasas los hechos, cuestionas tus primeras conclusiones y preparas un plan que puedas defender ante los demás.
+- **Ritualista.** Das un significado a cada muerte con un rito. Cantas una oración distinta por cada enemigo que abates, aunque tengas que entonarla de rodillas, con las manos ensangrentadas.
+- **Sensata.** Sopesas lo que tienes a mano y eliges una solución que puedas llevar a cabo. Si el techo se viene abajo, sacas a la gente primero y dejas para después la discusión sobre quién tuvo la culpa.
+- **Servicial.** Te encargas de lo que nadie quiere hacer. Limpias cuerpos, guardas secretos y arrastras heridos durante horas sin esperar recompensa. «No soy un héroe. Solo el último que no huyó».
+- **Tranquila.** Mantienes la calma incluso cuando todos a tu alrededor gritan. Hablas despacio, te tomas tu tiempo para responder y puedes desesperar a quien necesita una decisión inmediata.

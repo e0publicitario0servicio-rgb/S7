@@ -52,3 +52,8 @@ Consulta los conceptos y las reglas de S7 por tema.
 - [[Límite de inversión]]
 - [[Límite natural]]
 - [[Estados alterados]]
+
+## Personalidad
+
+- [[Filosofías]]
+- [[Conductas]]
